@@ -1,0 +1,37 @@
+{
+  "name": "ai-test-generation-agent",
+  "version": "1.0.0",
+  "description": "AI Agent that generates Jest tests from code, contracts, and bug reports.",
+  "main": "dist/index.js",
+  "scripts": {
+    "agent:generate": "node --import tsx src/cli.ts generate",
+    "build": "tsc --noEmit",
+    "demo": "node --import tsx src/cli.ts demo",
+    "test": "jest --runInBand",
+    "test:sample": "jest src/sample-app/__tests__ --runInBand"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "testing",
+    "jest",
+    "openai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "openai": "^6.37.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.2",
+    "jest": "^30.4.1",
+    "ts-jest": "^29.4.9",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
